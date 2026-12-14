@@ -1,0 +1,185 @@
+export const FEATURED_DEMO_SONG = {
+  id: 'featured-demo-01',
+  title: 'Golden Light on Marine Drive',
+  recipientName: 'Ananya',
+  relationship: 'Wife',
+  occasion: 'Anniversary',
+  memories:
+    'Walking by the ocean after monsoon rain, sharing filter coffee at dawn, and dancing in our tiny first apartment kitchen.',
+  emotions: ['Love', 'Romantic', 'Nostalgia'],
+  language: 'English',
+  genre: 'Acoustic',
+  vocalPreference: 'Duet',
+  duration: '3:18',
+  durationSeconds: 198,
+  createdAt: '2026-12-08',
+  status: 'Completed',
+  isFavourite: true,
+  coverVariant: 'violet-rose',
+  lyrics: [
+    {
+      section: 'Verse 1',
+      text: 'Monsoon clouds cleared out by five,\nFootsteps slow on Marine Drive.\nYou held two cups of warm sweet tea,\nAnd laughed into the salty breeze.',
+    },
+    {
+      section: 'Chorus',
+      text: 'Ananya, you are my golden light,\nMy favourite song in the quiet night.\nEvery mile, every kitchen dance,\nStill feels just like our very first glance.',
+    },
+    {
+      section: 'Verse 2',
+      text: 'Boxes stacked along the hall,\nChasing dreams both big and small.\nThrough every storm and sunlit day,\nYour hand in mine still lights the way.',
+    },
+    {
+      section: 'Bridge',
+      text: 'Here is to the years still left to write,\nTo morning coffee and soft moonlight.',
+    },
+  ],
+};
+
+export const INITIAL_MOCK_SONGS = [
+  {
+    id: 'song-101',
+    title: 'Golden Light on Marine Drive',
+    recipientName: 'Ananya',
+    relationship: 'Wife',
+    occasion: 'Anniversary',
+    memories:
+      'Walking by the ocean after monsoon rain, sharing filter coffee at dawn, and dancing in our tiny first apartment kitchen.',
+    emotions: ['Love', 'Romantic', 'Nostalgia'],
+    language: 'English',
+    genre: 'Acoustic',
+    vocalPreference: 'Duet',
+    duration: '3:18',
+    durationSeconds: 198,
+    createdAt: '2026-12-08',
+    status: 'Completed',
+    isFavourite: true,
+    coverVariant: 'violet-rose',
+    lyrics: FEATURED_DEMO_SONG.lyrics,
+  },
+  {
+    id: 'song-102',
+    title: 'Twenty-Five Candles for Kabir',
+    recipientName: 'Kabir',
+    relationship: 'Best Friend',
+    occasion: 'Birthday',
+    memories:
+      'Late-night guitar jams on the hostel terrace, getting lost driving to Pondicherry, and always ordering extra garlic bread.',
+    emotions: ['Happiness', 'Friendship', 'Celebration', 'Funny'],
+    language: 'English',
+    genre: 'Pop',
+    vocalPreference: 'Male',
+    duration: '2:54',
+    durationSeconds: 174,
+    createdAt: '2026-12-05',
+    status: 'Completed',
+    isFavourite: true,
+    coverVariant: 'indigo-fuchsia',
+    lyrics: [
+      {
+        section: 'Verse 1',
+        text: 'Hostel terrace, half-tuned strings,\nPlanning out impossible things.\nMissed the turn to Pondicherry bay,\nStill made it our best holiday.',
+      },
+      {
+        section: 'Chorus',
+        text: 'Raise a glass, Kabir, tonight,\nTwenty-five and shining bright.\nThrough every crazy detour road,\nYou are the friend who shares the load.',
+      },
+      {
+        section: 'Verse 2',
+        text: 'Extra garlic bread at two a.m.,\nLaughing till we start again.\nNo matter where the next years fly,\nOur melody will never die.',
+      },
+    ],
+  },
+  {
+    id: 'song-103',
+    title: 'Amma’s Warm Morning Kitchen',
+    recipientName: 'Lakshmi',
+    relationship: 'Mother',
+    occasion: "Mother's Day",
+    memories:
+      'Waking up to the scent of cardamom and jasmine, your patient encouragement before every exam, and humming soft tunes while folding laundry.',
+    emotions: ['Gratitude', 'Love', 'Emotional'],
+    language: 'Hindi',
+    genre: 'Classical',
+    vocalPreference: 'Female',
+    duration: '3:42',
+    durationSeconds: 222,
+    createdAt: '2026-12-01',
+    status: 'Completed',
+    isFavourite: false,
+    coverVariant: 'midnight-lavender',
+    lyrics: [
+      {
+        section: 'Verse 1',
+        text: 'Cardamom steam in the morning air,\nQuiet strength in every prayer.\nYou stayed awake beside my desk,\nTurning every worry into rest.',
+      },
+      {
+        section: 'Chorus',
+        text: 'Amma, your voice is home to me,\nThe gentlest kind of harmony.\nEvery step I bravely take,\nIs built upon the love you make.',
+      },
+      {
+        section: 'Bridge',
+        text: 'Jasmine blooms beside the door,\nThank you now and evermore.',
+      },
+    ],
+  },
+  {
+    id: 'song-104',
+    title: 'Cap in the Sky',
+    recipientName: 'Maya',
+    relationship: 'Sister',
+    occasion: 'Graduation',
+    memories:
+      'Pulling all-nighters with iced coffee, your first lab presentation, and never giving up even when finals felt endless.',
+    emotions: ['Inspiration', 'Celebration', 'Happiness'],
+    language: 'English',
+    genre: 'Pop',
+    vocalPreference: 'Female',
+    duration: '3:05',
+    durationSeconds: 185,
+    createdAt: '2026-12-10',
+    status: 'In Progress',
+    isFavourite: false,
+    coverVariant: 'plum-gold',
+    lyrics: [
+      {
+        section: 'Verse 1',
+        text: 'Iced coffee rings on notebook pages,\nBuilding courage through the stages.\nLate-night doubts turned into spark,\nYou found your brilliance in the dark.',
+      },
+      {
+        section: 'Chorus',
+        text: 'Throw your cap into the sky, Maya,\nWatch the whole horizon light up.\nEvery dream you chased so long,\nNow turns into your victory song.',
+      },
+    ],
+  },
+  {
+    id: 'song-105',
+    title: 'Sunday Porch & Old Vinyl',
+    recipientName: 'Vikram',
+    relationship: 'Father',
+    occasion: "Father's Day",
+    memories:
+      'Teaching me to ride a bicycle on the empty lane, fixing old radios together, and your dry jokes at the dinner table.',
+    emotions: ['Gratitude', 'Nostalgia', 'Funny'],
+    language: 'English',
+    genre: 'Folk',
+    vocalPreference: 'Male',
+    duration: '3:12',
+    durationSeconds: 192,
+    createdAt: '2026-12-12',
+    status: 'Lyrics Ready',
+    isFavourite: false,
+    coverVariant: 'navy-violet',
+    lyrics: [
+      {
+        section: 'Verse 1',
+        text: 'Two wheels wobbling down the street,\nYou ran behind in dusty heat.\n"Look ahead, don’t watch the ground,"\nBest advice I ever found.',
+      },
+      {
+        section: 'Chorus',
+        text: 'Sunday porch and spinning vinyl,\nYour steady heart is timeless, final.\nEven when your jokes fall flat,\nI would not trade a day of that.',
+      },
+    ],
+  },
+];
+
